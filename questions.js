@@ -4200,606 +4200,611 @@ const QUESTIONS_DATABASE = {
     // Naturaleza---------------------------------------------------------------------------------------
 
     {
-      id: "naturaleza",
-      name: "Naturaleza",
-      icon: "🌿",
-      questions: [
-        {
-          "difficulty": "easy",
-          "question": "¿Qué órgano de la planta realiza la fotosíntesis?",
-          "options": ["Raíz", "Tallo", "Hoja", "Flor"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué gas liberan las plantas durante la fotosíntesis?",
-          "options": ["Dióxido de carbono", "Oxígeno", "Nitrógeno", "Hidrógeno"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué parte de la flor contiene los óvulos?",
-          "options": ["Estambre", "Pistilo", "Pétalo", "Sépalo"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué grupo de plantas produce flores y frutos?",
-          "options": ["Gimnospermas", "Angiospermas", "Pteridofitas", "Briofitas"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué proceso pierden agua las plantas por las hojas?",
-          "options": ["Fotosíntesis", "Transpiración", "Respiración", "Germinación"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta carnívora tiene trampas en forma de jarra?",
-          "options": ["Drosera", "Dionaea", "Nepenthes", "Utricularia"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué adaptación tienen las cactáceas para almacenar agua?",
-          "options": ["Hojas anchas", "Tallo suculento", "Raíz corta", "Flor grande"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué tipo de reproducción usan las esporas?",
-          "options": ["Sexual", "Asexual", "Partenogenesis", "Clonación"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué polinizador típico visita las flores de lavanda?",
-          "options": ["Colibrí", "Abeja", "Murciélago", "Viento"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta es fuente natural de aspirina?",
-          "options": ["Digital", "Salix (sauce)", "Belladona", "Eucalipto"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué gas utilizan las plantas en la respiración celular?",
-          "options": ["Oxígeno", "Dióxido de carbono", "Nitrógeno", "Metano"],
-          "correct": 0
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué fruto tiene semillas en el exterior?",
-          "options": ["Manzana", "Fresa", "Plátano", "Naranja"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué horizonte del suelo es rico en materia orgánica?",
-          "options": ["A", "B", "C", "R"],
-          "correct": 0
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué bioma alberga la mayor biodiversidad vegetal?",
-          "options": ["Tundra", "Desierto", "Selva tropical", "Taiga"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta flota en lagos y es considerada maleza invasora?",
-          "options": ["Loto", "Jacinto de agua", "Nenúfar", "Alga"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué pigmento da color verde a las hojas?",
-          "options": ["Caroteno", "Clorofila", "Xantofila", "Antocianina"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué órgano absorbe agua y minerales en la planta?",
-          "options": ["Hoja", "Tallo", "Raíz", "Flor"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué tipo de planta vive sobre otra sin parasitarla?",
-          "options": ["Parasita", "Epífita", "Carnívora", "Halófita"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué sustancia forman los tubos de las equisetáceas?",
-          "options": ["Celulosa", "Lignina", "Sílice", "Pectina"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué proceso convierte N₂ atmosférico en amonio usable por plantas?",
-          "options": ["Nitrificación", "Fijación biológica", "Desnitrificación", "Amonificación"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta produce algodón comercial?",
-          "options": ["Gossypium", "Linum", "Cannabis", "Corchorus"],
-          "correct": 0
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Quo órgano de la célula vegetal almacena cloroplastos?",
-          "options": ["Mitocondria", "Cloroplasto", "Vacuola", "Núcleo"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué tipo de fruto es el tomate botánicamente?",
-          "options": ["Baya", "Drupa", "Capsula", "Aquenio"],
-          "correct": 0
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta es un cactus columnar del desierto de Sonora?",
-          "options": ["Saguaro", "Opuntia", "Peyote", "Barrel"],
-          "correct": 0
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué hongo forma micorriza con raíces de árboles?",
-          "options": ["Bacteria", "Hongo", "Alga", "Liquen"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué planta marina produce oxígeno y forma praderas submarinas?",
-          "options": ["Alga roja", "Posidonia", "Kelpy", "Sargazo"],
-          "correct": 1
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué color suelen tener las hojas en otoño por los carotenoides?",
-          "options": ["Rojo", "Verde", "Amarillo", "Azul"],
-          "correct": 2
-        },
-        {
-          "difficulty": "easy",
-          "question": "¿Qué tipo de semilla necesita estratificación fría para germinar?",
-          "options": ["Cactus", "Conífera", "Manzana", "Hierba"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de fotosíntesis usan las plantas de clima seco para evitar pérdida de agua?",
-          "options": ["C3", "C4", "CAM", "C2"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué phytohormona regula la caída de hojas?",
-          "options": ["Auxina", "Giberelina", "Abscísico", "Citoquinina"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de célula vegetal tiene paredes lignificadas y muerte programada?",
-          "options": ["Parénquima", "Colénquima", "Esfénquima", "Xilema"],
-          "correct": 3
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta produce ricina, un potente veneno?",
-          "options": ["Ricinus", "Digital", "Atropa", "Conium"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué órgano forman los nódulos en leguminosas?",
-          "options": ["Raíz", "Tallo", "Hoja", "Flor"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué grupo de plantas carece de sistema vascular?",
-          "options": ["Pteridofitas", "Angiospermas", "Briofitas", "Gimnospermas"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de polinización realizan los quirópteros?",
-          "options": ["Anemofilia", "Entomofilia", "Quirópterofilia", "Ornitofilia"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué compuesto da olor característico a la tierra tras llover?",
-          "options": ["Geosmina", "Clorofila", "Etileno", "Metano"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de fruto es la nuez botánicamente?",
-          "options": ["Baya", "Drupa", "Capsula", "Aquenio"],
-          "correct": 1
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Quo proceso abre los poros del estoma al aumentar luz?",
-          "options": ["Apertura potásmica", "Cierre calcico", "Transpiración", "Fotosíntesis"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta endémica de Socorro está en peligro crítico?",
-          "options": ["Arce", "Cedro", "Guayacán", "Síndrome de Socorro"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de fotosíntesis usan el maíz y la caña?",
-          "options": ["C3", "C4", "CAM", "C2"],
-          "correct": 1
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué enzima fija CO₂ en el ciclo de Calvin?",
-          "options": ["Rubisco", "PEP-carboxilasa", "Nitrato-reductasa", "ATP-sintasa"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta produce capsaicina en sus frutos?",
-          "options": ["Pimiento", "Tomate", "Berenjena", "Papa"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de raíz poseen las orquídeas epífitas?",
-          "options": ["Pivotante", "Adventicia", "Aérea velamen", "Nodulada"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué órgano secretan las glándulas de néctar?",
-          "options": ["Sépalo", "Pétalo", "Estambre", "Flor"],
-          "correct": 3
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué grupo de plantas tiene semillas desnudas?",
-          "options": ["Angiospermas", "Gimnospermas", "Pteridofitas", "Briofitas"],
-          "correct": 1
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Quo tipo de simbiosis forman los micorrizas?",
-          "options": ["Mutualismo", "Comensalismo", "Parasitismo", "Competencia"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta marina es endémica del Mediterráneo y forma praderas?",
-          "options": ["Posidonia oceanica", "Zostera", "Cymodocea", "Thalassia"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de célula vegetal realiza la fotosíntesis?",
-          "options": ["Epidermis", "Parénquima en empalizada", "Xilema", "Floema"],
-          "correct": 1
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta produce alcaloides como la morfina?",
-          "options": ["Adormidera", "Belladona", "Digital", "Estramonio"],
-          "correct": 0
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué tipo de crecimiento vegetal es indeterminado?",
-          "options": ["Primario", "Secundario", "Apical", "Intercalar"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué pigmento da color rojo a los frutos maduros?",
-          "options": ["Clorofila", "Caroteno", "Licopeno", "Xantofila"],
-          "correct": 2
-        },
-        {
-          "difficulty": "medium",
-          "question": "¿Qué planta xerófita abre sus estomas solo de noche?",
-          "options": ["Cactus", "Acacia", "Algodón", "Roble"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de RNA transporta aminoácidos durante la traducción en cloroplastos?",
-          "options": ["mRNA", "tRNA", "rRNA", "snRNA"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué proteína de la pared celular vegetal confiere rigidez?",
-          "options": ["Celulosa", "Lignina", "Pectina", "Callosa"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Quo mecanismo de co-evolución planta-polinizador propuso Darwin con Angraecum?",
-          "options": ["Mimetismo", "Polinización por esphingidos", "Camuflaje", "Parasitismo"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué enzima clave permite la fijación de nitrógeno en nódulos de leguminosas?",
-          "options": ["Nitrogenasa", "Nitrato-reductasa", "Nitrito-reductasa", "Glutamina-sintetasa"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de fotoreceptor detecta luz roja lejana en plantas?",
-          "options": ["Fito cromo", "Criptocromo", "Fototropina", "Rieske"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de planta fue revivida de una semilla de 32 000 años en Siberia?",
-          "options": ["Silene stenophylla", "Arctic lupine", "Cotton grass", "Saxifraga"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de selección natural favorece la toxicidad en plantas?",
-          "options": ["Selección direccional", "Estabilizante", "Disruptiva", "Sexual"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué plántulas toleran 2 000 Gy de radiación gamma en experimentos de ISS?",
-          "options": ["Arabidopsis", "Tabaco", "Trigo", "Arroz"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta la isla de Socorro (México)?",
-          "options": ["15 %", "30 %", "50 %", "70 %"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de defensa vegetal activa el sistema SA frente a patógenos?",
-          "options": ["R genes", "PAMP-triggered immunity", "Effector-triggered immunity", "Hormona salicílica"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de RNA silenciador regula genes de maduración en tomate?",
-          "options": ["miRNA", "siRNA", "lncRNA", "piRNA"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué proteína de resistencia (R) detecta efectores de patógenos?",
-          "options": ["NB-LRR", "LRR-RLK", "PRR", "PIP"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de arce fue reintroducida en Socorro tras extinguirse en el siglo XX?",
-          "options": ["Acer binzayedii", "Acer grandidentatum", "Acer saccharum", "Acer rubrum"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de metabolismo secundario producen benzoxazinoides en maíz?",
-          "options": ["Alcaloides", "Terpenoides", "Fenilpropanoides", "Glucosinolatos"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de señalización utiliza óxido nítrico en plantas?",
-          "options": ["ROS", "NO", "SA", "JA"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de selección deja huella de selección balanceada en genomas vegetales?",
-          "options": ["Selección direccional", "Estabilizante", "Disruptiva", "Funda"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué método CRISPR editó el gen ALS en tomate para resistencia?",
-          "options": ["CRISPR-Cas9", "CRISPR-Cpf1", "Base editing", "Prime editing"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta el archipiélago de Revillagigedo?",
-          "options": ["10 %", "25 %", "40 %", "60 %"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de tolerancia a sal activa el NHX1 en cloroplastos?",
-          "options": ["Compartimentalización de Na+", "Excreción", "Osmoprotección", "Ajuste osmótico"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de RNA viral derivado induce silenciamiento en plantas?",
-          "options": ["vsiRNA", "miRNA", "siRNA", "piRNA"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de cactus columnar endémico de Querétaro está en riesgo?",
-          "options": ["Cephalocereus senilis", "Polaskia chende", "Echinocactus grusonii", "Stenocereus queretaroensis"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de defensa activa el sistema jasmonato frente a herbívoros?",
-          "options": ["Proteasas", "PI", "PR genes", "ROS"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta la Sierra Gorda (México)?",
-          "options": ["5 %", "15 %", "25 %", "35 %"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué método de propagación vegetativa usa meristemos para clones masivos?",
-          "options": ["Estaca", "Acodo", "Micropropagación", "Injerto"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de metabolismo secundario produce taxol en Taxus?",
-          "options": ["Alcaloide", "Terpenoide", "Fenilpropanoide", "Glucosinolato"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de señalización utiliza etileno en maduración de frutos?",
-          "options": ["Receptores ETR", "Fito cromo", "Criptocromo", "Phototropina"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de pino endémico de Baja California está en riesgo?",
-          "options": ["Pinus lagunae", "Pinus radiata", "Pinus arizonica", "Pinus hartwegii"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta el Cañón del Sumidero?",
-          "options": ["5 %", "10 %", "20 %", "30 %"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de tolerancia a sequía activa LEA proteins en semillas?",
-          "options": ["Osmoprotección", "Desecación", "Ajuste osmótico", "Compartimentalización"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué método de edición base permite cambiar C→T sin doble ruptura?",
-          "options": ["CRISPR-Cas9", "Base editing", "Prime editing", "CRISPR-Cpf1"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de RNA guía dirige Cas9 al gen blanco en edición vegetal?",
-          "options": ["sgRNA", "miRNA", "siRNA", "piRNA"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de defensa activa PR genes tras ataque de hongos?",
-          "options": ["SA", "JA", "ET", "ABA"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de encino endémico de Querétaro forma bosques en el 20 % del estado?",
-          "options": ["Quercus rugosa", "Quercus eduardi", "Quercus deserticola", "Quercus resinosa"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta el Valle de los Fantasmas?",
-          "options": ["5 %", "15 %", "25 %", "35 %"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de señalización utiliza ROS como segunda señal en plantas?",
-          "options": ["SA", "JA", "ET", "ABA"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué método de propagación in vitro usa callos para regenerar plantas?",
-          "options": ["Micropropagación", "Estaca", "Acodo", "Injerto"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de metabolismo secundario produce morfina en Papaver?",
-          "options": ["Alcaloide", "Terpenoide", "Fenilpropanoide", "Glucosinolato"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de tolerancia a calor activa HSPs en cloroplastos?",
-          "options": ["Desnaturalización", "Plegamiento", "Compartimentalización", "Ajuste osmótico"],
-          "correct": 1
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de cactus endémico de Querétaro forma 'cardonales'?",
-          "options": ["Cephalocereus senilis", "Polaskia chende", "Echinocactus grusonii", "Myrtillocactus geometrizans"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta la Sierra de Alvarez?",
-          "options": ["10 %", "20 %", "30 %", "40 %"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de defensa vegetal activa callosa en plasmodesmos?",
-          "options": ["Virus", "Hongo", "Bacteria", "Nematodo"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué método de edición permite insertar grandes fragmentos sin DSB?",
-          "options": ["CRISPR-Cas9", "Prime editing", "CAST", "BIBAC"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de RNA antisense regula la maduración de tomate rin?",
-          "options": ["siRNA", "miRNA", "lncRNA", "asRNA"],
-          "correct": 3
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de tolerancia a frió activa AFPs en plantas?",
-          "options": ["Crioprotección", "Ajuste osmótico", "Compartimentalización", "Desecación"],
-          "correct": 0
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué especie de pino endémico de Sierra Gorda forma bosques en altitud?",
-          "options": ["Pinus pseudostrobus", "Pinus leiophylla", "Pinus montezumae", "Pinus herrerae"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué tipo de endemismo vegetal presenta el noreste de Querétaro?",
-          "options": ["15 %", "25 %", "35 %", "45 %"],
-          "correct": 2
-        },
-        {
-          "difficulty": "hard",
-          "question": "¿Qué mecanismo de señalización utiliza Ca²⁺ como segunda señal en plantas?",
-          "options": ["ROS", "NO", "SA", "JA"],
-          "correct": 0
-        }
-      ],
+  id: "naturaleza",
+  name: "Naturaleza y Biología en Colombia",
+  icon: "🌿",
+  questions: [
+    // === FÁCIL (34 preguntas) ===
+    {
+      "difficulty": "easy",
+      "question": "¿Cuál es el animal nacional de Colombia?",
+      "options": ["Oso de anteojos", "Guacamaya", "Rana dorada", "Puma"],
+      "correct": 0
     },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué departamento alberga el Parque Nacional Natural Tayrona?",
+      "options": ["Magdalena", "La Guajira", "Cesar", "Bolívar"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Cuál es el único oso de Sudamérica y vive en los Andes colombianos?",
+      "options": ["Oso negro", "Oso pardo", "Oso polar", "Oso de anteojos"],
+      "correct": 3
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué río es clave para el ecosistema del delfín del río Magdalena?",
+      "options": ["Cauca", "Magdalena", "Atrato", "Putumayo"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ecosistema único de los Andes colombianos se encuentra entre los 3.000 y 4.500 msnm?",
+      "options": ["Bosque andino", "Páramo", "Selva húmeda", "Manglar"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de rana endémica de Colombia es considerada símbolo de la Sierra Nevada?",
+      "options": ["Rana marsupial", "Rana dardo", "Rana dorada", "Rana de cristal"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué institución coordina el Sistema Nacional de Áreas Protegidas en Colombia?",
+      "options": ["MinAmbiente", "Parques Nacionales Naturales", "IDEAM", "Humboldt"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué palma es símbolo nacional de Colombia?",
+      "options": ["Palma de coco", "Palma aceitera", "Palma de cera", "Palma real"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿En qué región natural se encuentra el Desierto de La Guajira?",
+      "options": ["Caribe", "Andina", "Pacífica", "Orinoquía"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ave es el ave nacional de Colombia?",
+      "options": ["Guacamaya roja", "Cóndor andino", "Pico de coral", "Colibrí de cola ancha"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué departamento tiene la mayor extensión de manglar en Colombia?",
+      "options": ["Chocó", "Bolívar", "Nariño", "Córdoba"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ecosistema marino se encuentra en el archipiélago de San Andrés?",
+      "options": ["Arrecifes de coral", "Praderas de posidonia", "Manglares", "Todos los anteriores"],
+      "correct": 3
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de tortuga marina anida en las playas del Caribe colombiano?",
+      "options": ["Tortuga verde", "Tortuga laúd", "Tortuga carey", "Todas las anteriores"],
+      "correct": 3
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué río es el más caudaloso de Colombia?",
+      "options": ["Magdalena", "Cauca", "Atrato", "Putumayo"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ciudad alberga el Instituto de Investigación de Recursos Biológicos Alexander von Humboldt?",
+      "options": ["Cali", "Medellín", "Bogotá", "Villavicencio"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de jaguar habita en la Amazonía colombiana?",
+      "options": ["Panthera leo", "Panthera tigris", "Panthera onca", "Leopardus pardalis"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué departamento es el más biodiverso por unidad de área en el mundo?",
+      "options": ["Amazonas", "Chocó", "Antioquia", "Valle del Cauca"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué lago natural es el más grande de Colombia?",
+      "options": ["Lago Calima", "Lago de Tota", "Laguna de la Cocha", "Embalse del Peñol"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de colibrí es endémica de Colombia?",
+      "options": ["Colibrí gigante", "Colibrí de Santa Marta", "Colibrí picoespada", "Colibrí de barbilla azul"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ecosistema cubre la mayor parte del territorio colombiano?",
+      "options": ["Selva húmeda tropical", "Páramo", "Sabana", "Manglar"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de pez es endémica del río Magdalena?",
+      "options": ["Bocachico", "Bagre rayado", "Piracatinga", "Sábalo"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué parque nacional protege el Pico Cristóbal Colón, el más alto de Colombia?",
+      "options": ["Sierra Nevada de Santa Marta", "Los Nevados", "Tayrona", "Nevado del Ruiz"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de mono se encuentra en el Chocó biogeográfico?",
+      "options": ["Mono araña", "Mono aullador", "Mono tití cabeza de algodón", "Mono capuchino"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué institución monitorea la deforestación en la Amazonía colombiana?",
+      "options": ["IDEAM", "Humboldt", "MinAmbiente", "Sinchi"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de ballena visita las costas del Pacífico colombiano para reproducirse?",
+      "options": ["Ballena azul", "Ballena jorobada", "Orca", "Beluga"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué planta es usada tradicionalmente por los pueblos indígenas del Amazonas en rituales espirituales?",
+      "options": ["Coca", "Yagé (ayahuasca)", "Tabaco", "Marihuana"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué río forma parte de la frontera entre Colombia y Brasil?",
+      "options": ["Caquetá", "Guaviare", "Putumayo", "Vaupés"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de tiburón se encuentra en el archipiélago de Malpelo?",
+      "options": ["Tiburón blanco", "Tiburón martillo", "Tiburón ballena", "Tiburón tigre"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué ecosistema se encuentra en la isla Gorgona?",
+      "options": ["Selva húmeda tropical", "Bosque seco", "Manglar", "Arrecife coralino"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de loro es endémica del Valle del Cauca?",
+      "options": ["Guacamaya roja", "Periquito frentirrojo", "Loro orejiamarillo", "Cotorra de cabeza amarilla"],
+      "correct": 2
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué departamento alberga el Parque Nacional Natural Serranía de la Macarena?",
+      "options": ["Meta", "Caquetá", "Guaviare", "Vichada"],
+      "correct": 0
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de felino es el más pequeño de América y vive en los Andes colombianos?",
+      "options": ["Ocelote", "Puma", "Tigrillo", "Gato andino"],
+      "correct": 3
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué río desemboca en el océano Pacífico y es vital para el Chocó?",
+      "options": ["San Juan", "Atrato", "Dagua", "Baudó"],
+      "correct": 1
+    },
+    {
+      "difficulty": "easy",
+      "question": "¿Qué especie de sapo es considerada una de las más tóxicas del mundo y es endémica de Colombia?",
+      "options": ["Sapo de caña", "Rana dardo dorada", "Sapo gigante", "Rana venenosa de Malpelo"],
+      "correct": 1
+    },
+
+    // === MEDIO (33 preguntas) ===
+    {
+      "difficulty": "medium",
+      "question": "¿Cuántas especies de aves tiene Colombia, la más biodiversa del mundo?",
+      "options": ["1,200", "1,900", "2,500", "3,100"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie endémica del río Magdalena está en peligro crítico de extinción?",
+      "options": ["Manatí", "Delfín rosado", "Delfín del río Magdalena", "Nutria de río"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué porcentaje del territorio colombiano corresponde a ecosistemas marinos?",
+      "options": ["10%", "20%", "37%", "50%"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de planta del Chocó es usada en investigación para biofármacos contra el cáncer?",
+      "options": ["Yagé", "Chanul", "Guayacán", "Palo de vino"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué institución gestiona el Centro de Investigación en Amazonía (Sinchi)?",
+      "options": ["MinAmbiente", "Humboldt", "MinCiencias", "Presidencia"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Cuántas especies endémicas de anfibios tiene Colombia?",
+      "options": ["150", "300", "500", "Más de 700"],
+      "correct": 3
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de mariposa endémica de Colombia fue declarada patrimonio natural en 2022?",
+      "options": ["Morpho peleides", "Heliconius hecale", "Parides vertumnus", "Caligo telamonius"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué ecosistema ocupa menos del 2% del territorio nacional pero alberga más del 40% de la biodiversidad de aves?",
+      "options": ["Selva húmeda", "Páramo", "Manglar", "Bosque seco"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de coral endémico del Caribe colombiano fue descrita en 2015?",
+      "options": ["Acropora palmata", "Orbicella faveolata", "Agaricia grahamae", "Mycetophyllia reesi"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Cuántas especies de orquídeas hay en Colombia aproximadamente?",
+      "options": ["1,200", "2,500", "4,200", "6,000"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de pez migratorio es clave en la pesca artesanal del río Magdalena?",
+      "options": ["Bocachico", "Sábalo", "Bagre rayado", "Capaz"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué grupo indígena colabora con científicos en conservación del conocimiento ancestral en la Amazonía?",
+      "options": ["Wayúu", "Emberá", "Nukak", "Ticuna"],
+      "correct": 3
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de planta del páramo es clave para la regulación hídrica en los Andes?",
+      "options": ["Frailejón", "Chusquea", "Puya", "Espeletia"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué porcentaje de la biodiversidad mundial alberga Colombia?",
+      "options": ["5%", "10%", "15%", "20%"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de tiburón martillo forma cardúmenes gigantes en Malpelo?",
+      "options": ["Sphyrna mokarran", "Sphyrna lewini", "Sphyrna tiburo", "Sphyrna zygaena"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de murciélago poliniza el agave en el norte de Colombia?",
+      "options": ["Leptonycteris", "Glossophaga", "Phyllostomus", "Carollia"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué ecosistema del Caribe colombiano está en mayor riesgo por el cambio climático?",
+      "options": ["Manglar", "Arrecife coralino", "Sabana", "Bosque seco"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de sapo de vidrio es endémica de la Cordillera Occidental?",
+      "options": ["Hyalinobatrachium", "Dendrobates", "Atelopus", "Rhinella"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de roedor es endémica del Páramo de Sumapaz?",
+      "options": ["Cuniculus paca", "Dasyprocta fuliginosa", "Neomicroxus bogotensis", "Proechimys chrysaeolus"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué institución publica el Atlas de la Biodiversidad de Colombia?",
+      "options": ["Parques Nacionales", "IDEAM", "Humboldt", "MinAmbiente"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de árbol es dominante en los bosques de niebla andinos?",
+      "options": ["Roble", "Cedro", "Encenillo", "Laurel"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de colibrí tiene el pico más largo del mundo y vive en Colombia?",
+      "options": ["Ensifera ensifera", "Patagona gigas", "Topaza pella", "Chlorostilbon mellisugus"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué porcentaje del territorio colombiano está protegido en áreas naturales?",
+      "options": ["10%", "15%", "20%", "30%"],
+      "correct": 2
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de rana marsupial es endémica del Pacífico colombiano?",
+      "options": ["Gastrotheca", "Atelopus", "Dendrobates", "Hyla"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué ecosistema ocupa el valle interandino del Magdalena Medio?",
+      "options": ["Bosque seco tropical", "Selva húmeda", "Sabana", "Páramo"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de pez gato es endémica del lago de Tota?",
+      "options": ["Trichomycterus", "Astyanax", "Poecilia", "No hay especies endémicas"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de palma es amenazada por la expansión agrícola en el Magdalena Medio?",
+      "options": ["Palma de cera", "Palma aceitera", "Palma real", "Palma de vino"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de loro de la región andina está en peligro por el tráfico ilegal?",
+      "options": ["Guacamaya roja", "Periquito frentirrojo", "Loro orejiamarillo", "Cotorra de Antioquia"],
+      "correct": 3
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de rana arborícola es endémica de la Sierra Nevada de Santa Marta?",
+      "options": ["Dendropsophus", "Boana", "Hyloscirtus", "Atelopus arsyecue"],
+      "correct": 3
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué tipo de suelo es predominante en el Chocó biogeográfico?",
+      "options": ["Andosol", "Ferralsol", "Histosol", "Leptosol"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de murciélago frugívoro es clave para la regeneración del bosque en el Pacífico?",
+      "options": ["Carollia perspicillata", "Artibeus jamaicensis", "Phyllostomus hastatus", "Sturnira lilium"],
+      "correct": 1
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de águila es el ave rapaz más grande de Colombia?",
+      "options": ["Águila arpía", "Águila crestada", "Águila mora", "Águila pescadora"],
+      "correct": 0
+    },
+    {
+      "difficulty": "medium",
+      "question": "¿Qué especie de danta habita en los bosques andinos y amazónicos?",
+      "options": ["Tapirus terrestris", "Tapirus pinchaque", "Tapirus bairdii", "Ninguna"],
+      "correct": 1
+    },
+
+    // === DIFÍCIL (33 preguntas) ===
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de sapo de la Sierra Nevada fue descrita en 2019 como 'Atelopus arsyecue'?",
+      "options": ["Rana dorada", "Sapo de la Sierra Nevada", "Rana marsupial", "Rana de cristal"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Cuántas especies de mamíferos tiene Colombia?",
+      "options": ["200", "300", "450", "570"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de planta del Chocó fue usada para desarrollar un fármaco contra el VIH?",
+      "options": ["Chanul", "Yagé", "Guayacán", "Palo de vino"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué resolución reglamentó el acceso a recursos genéticos en Colombia en 2015?",
+      "options": ["Resolución 1576", "Resolución 260", "Decreto 1376", "Ley 1658"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de colibrí endémico del Valle del Cauca fue redescubierta en 2022?",
+      "options": ["Colibrí del Cauca", "Colibrí de cabeza azul", "Colibrí de garganta violeta", "Colibrí de Santa Marta"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué porcentaje de las especies de plantas en Colombia son endémicas?",
+      "options": ["10%", "20%", "30%", "50%"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de rana de la Cordillera Central fue declarada extinta y luego redescubierta?",
+      "options": ["Atelopus ignescens", "Atelopus zeteki", "Atelopus bomolochos", "Ninguna ha sido redescubierta"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué modelo ecológico usa el IDEAM para predecir sequías en el Caribe?",
+      "options": ["Modelo ARIMA", "Modelo SWAT", "Modelo ENSO", "Modelo RegCM4"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de palma endémica del Magdalena Medio está en peligro crítico?",
+      "options": ["Ceroxylon quindiuense", "Wettinia fascicularis", "Attalea butyracea", "Euterpe oleracea"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Cuántas áreas protegidas marinas tiene Colombia?",
+      "options": ["5", "12", "19", "25"],
+      "correct": 2
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de peces dulceacuícolas son endémicos de la cuenca del río Cauca?",
+      "options": ["Más de 50", "Más de 100", "Más de 150", "Más de 200"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de oso hormiguero gigante habita en la Orinoquía colombiana?",
+      "options": ["Myrmecophaga tridactyla", "Tamandua tetradactyla", "Cyclopes didactylus", "Ninguna"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de árbol es dominante en los manglares del Caribe colombiano?",
+      "options": ["Rhizophora mangle", "Avicennia germinans", "Laguncularia racemosa", "Todas las anteriores"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de pez endémico del lago de Tota fue declarado extinto en 2020?",
+      "options": ["Capitán", "Tolombolo", "Bocú", "Ninguno ha sido declarado extinto"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de rana venenosa del Chocó es conocida por su color azul intenso?",
+      "options": ["Dendrobates tinctorius", "Oophaga sylvatica", "Dendrobates azureus", "Ameerega trivittata"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de murciélago vampiro es endémica de los Andes tropicales?",
+      "options": ["Desmodus rotundus", "Diphylla ecaudata", "Diaemus youngi", "Ninguna es endémica"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué porcentaje de los humedales en Colombia están en zonas urbanas?",
+      "options": ["20%", "30%", "40%", "50%"],
+      "correct": 2
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de cactus es endémica del desierto de La Guajira?",
+      "options": ["Melocactus curvispinus", "Stenocereus griseus", "Opuntia dillenii", "Pereskia aculeata"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de delfín de río fue descrita como especie nueva en 2005?",
+      "options": ["Inia geoffrensis", "Sotalia fluviatilis", "Inia boliviensis", "Ninguna en Colombia"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de árbol es símbolo del bosque seco tropical en el Caribe?",
+      "options": ["Guayacán", "Roble", "Cedro", "Laurel"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Cuántas especies de mariposas hay en Colombia?",
+      "options": ["1,500", "2,500", "3,500", "Más de 4,000"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de planta del páramo tiene más de 100 especies endémicas en Colombia?",
+      "options": ["Espeletia", "Puya", "Draba", "Senecio"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de loro fue declarada extinta en 2018 pero redescubierta en 2023?",
+      "options": ["Loro orejiamarillo", "Periquito frentirrojo", "Guacamaya verde", "Ninguna"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de pez migratorio sube desde el Caribe hasta el río Magdalena para desovar?",
+      "options": ["Sábalo", "Bocachico", "Bagre", "Capaz"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de águila arpía es monitoreada por drones en la Amazonía colombiana?",
+      "options": ["Harpya harpyja", "Morphnus guianensis", "Harpia solitaria", "Ninguna"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de tortuga de río es endémica del río Magdalena?",
+      "options": ["Podocnemis lewyana", "Kinosternon dunni", "Trachemys callirostris", "Ninguna es endémica"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de colibrí tiene el metabolismo más alto del mundo y vive en los Andes?",
+      "options": ["Ensifera ensifera", "Patagona gigas", "Oreotrochilus estella", "Chaetocercus bombus"],
+      "correct": 2
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de rana de cristal es endémica de la Cordillera Occidental?",
+      "options": ["Hyalinobatrachium nouns", "Hyalinobatrachium bergeri", "Hyalinobatrachium fleischmanni", "Hyalinobatrachium yaku"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de murciélago nectarívoro es clave para la polinización del frailejón?",
+      "options": ["Glossophaga soricina", "Lonchophylla robusta", "Platalina genovensium", "Anoura geoffroyi"],
+      "correct": 1
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de palma de cera fue declarada Patrimonio Natural de la Nación en 2014?",
+      "options": ["Ceroxylon quindiuense", "Ceroxylon alpinum", "Ceroxylon parvum", "Todas las anteriores"],
+      "correct": 3
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de oso de anteojos fue monitoreada con collares GPS en los Andes?",
+      "options": ["Tremarctos ornatus", "Melursus ursinus", "Helarctos malayanus", "Ursus thibetanus"],
+      "correct": 0
+    },
+    {
+      "difficulty": "hard",
+      "question": "¿Qué especie de pez endémico del río Bogotá fue redescubierto en 2022 tras creerse extinto?",
+      "options": ["Eremophilus mutisii", "Astyanax caucanus", "Trichomycterus bogotensis", "No ha sido redescubierto"],
+      "correct": 0
+    }
+  ]
+},
   ],
   config: {
     prizeLevels: [
